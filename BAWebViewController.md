@@ -1,1 +1,1 @@
-SuperClass: BAViewController(https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
+SuperClass: [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
