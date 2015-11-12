@@ -1,1 +1,1 @@
-SuperClass: UIViewController
+SuperClass: [UIViewController](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIViewController_Class/)
