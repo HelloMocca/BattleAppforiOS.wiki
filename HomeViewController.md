@@ -22,7 +22,7 @@ UIButton                    *moreArticleBtn
 >HomeViewController의 rootView의 subView로서 5개의 추가 기사를 요청하는 tap이벤트를 받는다.
 
 UIView                      *subArticleContainerView
->mainScrollView의 subView로서 4개 이상의 subArticleView를 가지며 추가 기사가 요청될 경우 view의 height가 늘어난다.
+>mainScrollView의 subView로서 4개 이상의 SubArticleView를 subView로 가지며 추가 기사가 요청될 경우 view의 height가 늘어난다.
 
  [BAWebViewController]
 (https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
