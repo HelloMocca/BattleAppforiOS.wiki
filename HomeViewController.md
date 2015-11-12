@@ -10,27 +10,31 @@ SuperClass : [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wi
 
 ## Properties
 NSMutableArray              *articles
-`HomeViewController에 나타날 뉴스기사(Article)의 배열.`
+>HomeViewController에 나타날 뉴스기사(Article)의 배열.
 
-    CGSize                      screenSize
+CGSize                      screenSize
+>mainScreen의 size값
 
-    UIScrollView                *mainScrollView
+UIScrollView                *mainScrollView
+>HomeViewController의 rootView의 subView로서 mainArticleView와 subArticleContainerView를 가진다. subArticleContainerView의 크기가 늘어나면 mainScrollView의 사이즈 또한 증가한다.
 
-    UITapGestureRecognizer      *tapRecognizer
+UIButton                    *moreArticleBtn
+>HomeViewController의 rootView의 subView로서 5개의 추가 기사를 요청하는 tap이벤트를 받는다.
 
-    UIButton                    *moreArticleBtn
-
-    UIView                      *subArticleContainerView
+UIView                      *subArticleContainerView
+>mainScrollView의 subView로서 4개 이상의 subArticleView를 가지며 추가 기사가 요청될 경우 view의 height가 늘어난다.
 
  [BAWebViewController]
 (https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
  *articleDetailViewController
+>MainArticleView 또는 SubArticleView에 tap이벤트가 발생할 경우 초기화되는 BAWebViewController를 참조한다.
 
-    MainArticleView             *mainArticleView
+[MainArticleView](https://github.com/HelloMocca/BattleAppforiOS/wiki/MainArticleView)
+  *mainArticleView
+>mainScrollView의 SubView로서 메인기사를 보여줄 MainArticleView를 참조한다.
 
-    int currOffset
-
-    int totalArticleCount
+int totalSubArticleCount
+>현재까지 화면에 출력된 서브 기사 수에 대한 값을 가진다.
 
 ## Initialize 
 
