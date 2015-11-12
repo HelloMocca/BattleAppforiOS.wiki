@@ -62,8 +62,7 @@ int totalSubArticleCount
 > Synchronous로 동작한다.
 > 응답으로 데이터를 받으면 Main Thread에서 attachNewsArticles가 호출되도록 한다.
 
-\- attachNewsArticles  
-`param: (NSDictionary *)jsonObject`  
+\- attachNewsArticles:(NSDictionary *)jsonObject  
 >jsonObject가 비어있는지 체크한다. 비어있을경우 로그를 출력하고 수행을 종료한다.  
 >json형태로 되어있는 기사정보를 파싱하여 Article Object로 매핑하고 articles 배열에 추가한다.  
 >attachMainArticle을 호출한다.
@@ -88,7 +87,27 @@ int totalSubArticleCount
 > SubArticleView를 subView로 가지는 subArticleContainerView를 초기화한다.  
 > 최초 4개의 SubArticleView를 추가하는 attachSubArticleBegan:toEnd를 호출한다.  
 
-## Discuss
+\- attachMainArticle
+> 메인 뉴스기사의 이미지, 제목, 작성자, 생성일을 출력하고 GestureRecognizer를 추가하여 tap 이벤트를 대기한다.    
+
+\- attachSubArticleBegan:(int)beganOffset toEnd:(int)endOffset
+> endOffset이 beganOffset보다 작거나 같을경우 수행을 종료한다.  
+> 시작 오프셋인 beganOffset과 종료 오프셋인 endOffset을 받아 기사를 담고있는 배열인 articles에서 해당 offset에 포함되는 기사를 차례대로 subArticleView로 생성하여 추가한다.  
+> 추가된 기사에 따라서 subArticleContainerView의 Frame과 mainScrollView의 contentSize를 재설정한다.  
+
+\- refreshMoreArticleBtnPosition 
+> 현재 추가된 기사의 개수에 따라 추가 기사출력을 요청하는 MoreArticleBtn의 위치를 재설정한다.  
+
+## Event Handle 메서드
+- articleTap:(UITapGestureRecognizer *)recognizer
+> MainArticleView 또는 SubArticleView에 대한 tap 이벤트가 발생할 경우 호출된다.  
+> 해당 기사를 보여주기위해 BAWebViewController를 생성하여 navigationController에 push한다.
+
+- (IBAction)moreArticleRequest:(id)sender  
+> MoreArticleBtn을 tap 할 경우 호출된다.
+> 추가로 5개의 서브기사를 출력하도록 attachSubArticleBegan:toEnd를 호출한다.  
+
+## Comment
 * 뉴스기사를 담당하는 mainScrollView를 별도의 클래스로 분리할 수 있을 것 같아보임.  
 
 
