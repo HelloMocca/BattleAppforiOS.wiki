@@ -13,3 +13,20 @@ NSString  *link
 
 UIWebView *webView  
 > 웹 페이지를 보여줄 WebView.  
+
+
+## UIViewController Override 메서드
+\- (void)viewDidLoad  
+>  webView를 초기화한다.
+
+\- (void)viewWillAppear  
+>  webView에 페이지를 요청하고 rootView에 subView로 추가한다.  
+
+\- (void)viewWillDisappear  
+>  URLCache를 지우고 rootView에서 webView를 제거한다.  
+
+\- (void)didReceiveMemoryWarning  
+>
+
+
+
