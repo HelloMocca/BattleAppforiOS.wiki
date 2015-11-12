@@ -99,11 +99,11 @@ int totalSubArticleCount
 > 현재 추가된 기사의 개수에 따라 추가 기사출력을 요청하는 MoreArticleBtn의 위치를 재설정한다.  
 
 ## Event Handle 메서드
-- articleTap:(UITapGestureRecognizer *)recognizer
+\- articleTap:(UITapGestureRecognizer *)recognizer
 > MainArticleView 또는 SubArticleView에 대한 tap 이벤트가 발생할 경우 호출된다.  
 > 해당 기사를 보여주기위해 BAWebViewController를 생성하여 navigationController에 push한다.
 
-- (IBAction)moreArticleRequest:(id)sender  
+\- (IBAction)moreArticleRequest:(id)sender  
 > MoreArticleBtn을 tap 할 경우 호출된다.
 > 추가로 5개의 서브기사를 출력하도록 attachSubArticleBegan:toEnd를 호출한다.  
 
