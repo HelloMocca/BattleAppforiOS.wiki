@@ -9,8 +9,9 @@ SuperClass : [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wi
 4. 네비게이션바는 보이지 않는다.
 
 ## Properties
-    NSMutableArray              *articles
-> HomeViewController에 나타날 뉴스기사(Article)의 배열.
+NSMutableArray              *articles
+`HomeViewController에 나타날 뉴스기사(Article)의 배열.`
+
     CGSize                      screenSize
 
     UIScrollView                *mainScrollView
