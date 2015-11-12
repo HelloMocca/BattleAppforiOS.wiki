@@ -38,5 +38,5 @@ int totalSubArticleCount
 
 ## Initialize 
 
- `- (instancetype)init`
+\- (instancetype)init
 > 
