@@ -8,3 +8,4 @@ __Model__
 __View__  
 [BAArticleView](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAArticleView)  
 [MainArticleView](https://github.com/HelloMocca/BattleAppforiOS/wiki/MainArticleView)  
+[SubArticleView](https://github.com/HelloMocca/BattleAppforiOS/wiki/SubArticleView)  
