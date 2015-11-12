@@ -7,6 +7,8 @@ SuperClass : [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wi
 2. View More Articles 버튼으로 추가로 5개의 기사를 보여준다.
 3. 서버로부터 요청 한번에 20개의 기사를 가져온다.(JSON Type)
 4. 네비게이션바는 보이지 않는다.
+5. 기사에 대한 View는 스크롤 뷰에 SubView로 추가된다.
+6. 스크롤 뷰의 Scroll Indicator는 보이지 않도록 한다.
 
 ## Properties
 NSMutableArray              *articles
@@ -36,10 +38,59 @@ UIView                      *subArticleContainerView
 int totalSubArticleCount
 >현재까지 화면에 출력된 서브 기사 수에 대한 값을 가진다.
 
-## Initialize 
+## Initialize 메서드
 
-\- init
+\- init  
 `return: HomeViewController instance`
 > superClass의 init을 수행하며 screenSize값과 totalSubArticleCount에 대한 초기화를 수행한다.
 
-\- view
+
+## UIViewController Override 메서드
+\- viewDidLoad
+> SubView를 초기화하는 setupSubViews를 호출.
+
+\- viewWillAppear
+> 네비게이션바를 완전투명하게(Alpha:0) 전환한다.
+> articleDetailViewController의 참조를 제거한다.
+
+\- didReceiveMemoryWarning
+
+
+## Data 요청메서드
+\- requestNewsData
+> API를 통해 20개의 뉴스기사 데이터를 요청한다.
+> Synchronous로 동작한다.
+> 응답으로 데이터를 받으면 Main Thread에서 attachNewsArticles가 호출되도록 한다.
+
+\- attachNewsArticles  
+`param: (NSDictionary *)jsonObject`  
+>jsonObject가 비어있는지 체크한다. 비어있을경우 로그를 출력하고 수행을 종료한다.  
+>json형태로 되어있는 기사정보를 파싱하여 Article Object로 매핑하고 articles 배열에 추가한다.  
+>attachMainArticle을 호출한다.
+>setupSubArticleView를 호출한다.
+>setupMoreArticleBtn을 호출한다.
+
+## View Setting 메서드
+\- setupSubViews  
+> 각각의 서브뷰에 대한 세팅 메서드를 호출한다.
+
+\- setupScrollView
+> mainScrollView에 대한 초기화 작업을 수행한다.
+
+\- setupNews
+> 최초 뉴스데이터에 대한 요청을 보낸다.  
+> MainArticleView에 대한 초기화를 수행하는 setupMainArticleView를 호출한다.  
+
+\- setupMainArticleView
+> MainArticleView를 초기화하고 mainScrollView에 subView로 추가한다.
+
+\- setupSubArticle
+> SubArticleView를 subView로 가지는 subArticleContainerView를 초기화한다.  
+> 최초 4개의 SubArticleView를 추가하는 attachSubArticleBegan:toEnd를 호출한다.  
+
+## Discuss
+* 뉴스기사를 담당하는 mainScrollView를 별도의 클래스로 분리할 수 있을 것 같아보임.  
+
+
+
+
