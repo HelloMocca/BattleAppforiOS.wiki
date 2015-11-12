@@ -1,5 +1,3 @@
-# HomeViewController
-
 SuperClass : BAViewController
 
 ## Description
