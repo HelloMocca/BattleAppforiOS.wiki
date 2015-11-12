@@ -39,7 +39,7 @@ int totalSubArticleCount
 ## Initialize 
 
 \- init
+`return: HomeViewController instance`
 > superClass의 init을 수행하며 screenSize값과 totalSubArticleCount에 대한 초기화를 수행한다.
-> return instancetype
 
 \- view
