@@ -21,7 +21,7 @@ SuperClass : [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wi
 
     UIView                      *subArticleContainerView
 
-    [BAWebViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
+### [BAWebViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
 )         *articleDetailViewController
 
     MainArticleView             *mainArticleView
