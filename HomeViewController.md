@@ -1,6 +1,10 @@
 SuperClass : [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)
 
 ## Description
+App을 처음 Launch했을 경우 나타나는 View를 제어한다.  
+가장 최근 기사를 상단에 mainArticleView로 노출시키고 날짜순으로 서브기사를 메인기사의 아래에 나열한다.  
+추가 기사를 요청하기 위해서 View More Articles 버튼을 제공한다.  
+
 
 ## Specification
 1. 1개의 메인기사와 4개 이상의 서브기사를 가진다.
