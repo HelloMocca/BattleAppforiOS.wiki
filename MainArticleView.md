@@ -26,12 +26,12 @@ UILabel *titleTextView
 
 ## BAArticle Override 메서드
 
-/- setFrame:(CGRect)frame
+\- setFrame:(CGRect)frame
 > subView들의 Frame을 spec에 맞게 조정한다.  
 > MainArticleView에 추가된 gradientLayer와 titleTextView에 대한 Frame재조정도 수행한다.  
 
-/- setupViews
+\- setupViews
 > MainArticleView에 추가된 gradientLayer와 titleTextView에 대한 View 초기화를 수행한다.
 
-/- attachArticleInViews:([Article](https://github.com/HelloMocca/BattleAppforiOS/wiki/Article) *)aArticle
+\- attachArticleInViews:([Article](https://github.com/HelloMocca/BattleAppforiOS/wiki/Article) *)aArticle
 > MainArticleView의 경우 titleView는 gradiant 효과만 표현하기 때문에 titleView의 텍스트를 제거하고 새롭게 추가된 titleTextView에 기사제목을 출력하도록 한다.  
