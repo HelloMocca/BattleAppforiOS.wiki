@@ -78,10 +78,10 @@ int totalSubArticleCount
 
 \- setupNews
 > 최초 뉴스데이터에 대한 요청을 보낸다.  
-> MainArticleView에 대한 초기화를 수행하는 setupMainArticleView를 호출한다.  
+> mainArticleView에 대한 초기화를 수행하는 setupMainArticleView를 호출한다.  
 
 \- setupMainArticleView
-> MainArticleView를 초기화하고 mainScrollView에 subView로 추가한다.
+> mainArticleView를 초기화하고 mainScrollView에 subView로 추가한다.
 
 \- setupSubArticle
 > SubArticleView를 subView로 가지는 subArticleContainerView를 초기화한다.  
