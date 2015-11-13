@@ -7,7 +7,7 @@ SuperClass: [BAPlayerSearchViewController](https://github.com/HelloMocca/BattleA
 
 ## BAPlayerSearchViewController Override method
 
-\- viewDidLoad  
+\- (void)viewDidLoad  
 > BAPlayerSearchViewControllerd에서 플레이어 선택시 발생하는 이벤트 처리를 위임하는 delegate를 self로 설정하여 해당 클래스에서 처리하도록 한다.  
 
 \- (void)didReceiveMemoryWarning  
