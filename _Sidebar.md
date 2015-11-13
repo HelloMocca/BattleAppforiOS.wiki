@@ -5,6 +5,7 @@ __Controller__
   
 [HomeViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
 [PlayerTableViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
+[PlayerInfoViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/PlayerInfoViewController)
 
 ***
 __Model__  
