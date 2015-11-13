@@ -1,0 +1,1 @@
+SuperClass: [UITableViewCell](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UITableViewCell_Class/)  
