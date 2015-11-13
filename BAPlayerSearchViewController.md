@@ -2,6 +2,8 @@ SuperClass: [UISearchDisplayController](https://developer.apple.com/library/prer
 
 ## Description
 
+## Specification
+
 ## Protocol
 
 ## Properties
