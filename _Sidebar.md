@@ -1,8 +1,9 @@
 __Controller__  
 [BAViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAViewController)  
 [BAWebViewController] (https://github.com/HelloMocca/BattleAppforiOS/wiki/BAWebViewController)  
-[HomeViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
 [BAPlayerSearchViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAPlayerSearchViewController)  
+***
+[HomeViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
 [PlayerTableViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
 
 __Model__  
