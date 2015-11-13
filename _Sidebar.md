@@ -4,7 +4,7 @@ __Controller__
 [BAPlayerSearchViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/BAPlayerSearchViewController)  
   
 [HomeViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
-[PlayerTableViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/HomeViewController)  
+[PlayerViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/PlayerViewController)  
 [PlayerInfoViewController](https://github.com/HelloMocca/BattleAppforiOS/wiki/PlayerInfoViewController)  
 
 ***
