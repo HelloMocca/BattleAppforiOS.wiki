@@ -7,11 +7,13 @@ SuperClass: [UISearchDisplayController](https://developer.apple.com/library/prer
 ## Specification
 1. 검색창은 네비게이션바에 위치하도록 한다.  
 2. 검색결과 tableView의 Cell은 [PlayerCell](https://github.com/HelloMocca/BattleAppforiOS/wiki/PlayerCell)을 사용한다.  
-3. Cell 사이의 Separate line은 보이지 않도록 한다.  
-4. Cell 을 구분하기 위해 홀수 Index의 Cell과 짝수 Index의 Cell은 각각 다른 음영을 가지도록 한다.  
-5. 검색결과 선수의 숫자가 10명 이상일 경우 초기 10명까지만 출력한다.  
-6. More Player 버튼을 통해 다음 10명의 선수를 추가로 출력한다.  
-7. 더이상 선수가 없을 경우 버튼이 사라지도록 한다.  
+3. Cell 의 Height는 80으로 한다. 
+4. Cell 사이의 Separate line은 보이지 않도록 한다.  
+5. Cell 을 구분하기 위해 홀수 Index의 Cell과 짝수 Index의 Cell은 각각 다른 음영을 가지도록 한다.  
+6. 검색결과 선수의 숫자가 10명 이상일 경우 초기 10명까지만 출력한다.  
+7. More Player 버튼을 통해 다음 10명의 선수를 추가로 출력한다.  
+8. 더이상 선수가 없을 경우 버튼이 사라지도록 한다.  
+9. 검색결과가 없을경우 Player Not Found를 표기해준다.  
 
 ## Protocol
 
